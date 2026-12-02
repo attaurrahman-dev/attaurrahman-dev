@@ -5,8 +5,7 @@ I handle the whole product, from the database and secure APIs to a clean, easy-t
 I write simple, clean code, keep communication clear and deliver on time, so you can launch with confidence.<br />
 I am open to freelance and remote work. Let's build something great together.
 
-<br />
-<br />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=3178C6&height=3" width="100%" alt="" />
 
 ## Currently Working On :
 
@@ -16,7 +15,7 @@ I am open to freelance and remote work. Let's build something great together.
 <br/>
 My Goal: Forward Deployed Engineer, working directly with clients to turn their business problems into reliable solutions.
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=3178C6&height=3" width="100%" alt="" />
 
 <h3 align="left">Contact: </h3>
 
@@ -29,6 +28,8 @@ My Goal: Forward Deployed Engineer, working directly with clients to turn their 
 </table>
 
 ---
+---
+
 
 ## Tech Stack :
 
