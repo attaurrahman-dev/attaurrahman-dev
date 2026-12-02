@@ -13,6 +13,7 @@ I am open to freelance and remote work. Let's build something great together.
 - GenAI
 - Agentic AI
 - System Design
+<br/>
 **My Goal:** Forward Deployed Engineer, working directly with clients to turn their business problems into reliable solutions.
 
 ---
