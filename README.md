@@ -4,10 +4,11 @@
 
 ## About Me
 
-I turn business ideas into fast, reliable web applications that are ready for real users.<br />
-I take care of the whole product, from the database and secure APIs to a clean, easy-to-use interface.<br />
-My code is simple and clean, my communication is clear, and my delivery is on time, so you can launch with confidence.<br />
-I am open to freelance and remote work. Let's build something great together.
+**I build web products that launch on time and work for real users.**
+
+From the database and secure APIs to a clean, easy-to-use interface, I take your idea all the way to a live product, with simple code and clear communication at every step.
+
+**Open to freelance and remote work.** Have an idea or a role in mind? Let's talk.
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=3178C6&height=3" width="100%" alt="" />
 
