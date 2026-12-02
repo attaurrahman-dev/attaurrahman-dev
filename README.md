@@ -1,5 +1,5 @@
 ## About Me :
-<h3 align="left">Hello, I'm Atta</h3>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=3178C6&height=170&section=header&text=Hello%2C%20I%27m%20Atta&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Full-Stack%20Developer%20%7C%20MERN%2C%20Next.js%2C%20TypeScript&descSize=16&descAlignY=60" width="100%" alt="Hello, I'm Atta" />
 A full-stack developer who turns business ideas into fast, reliable web applications that are ready for real users.<br />
 I handle the whole product, from the database and secure APIs to a clean, easy-to-use interface, using MERN, Next.js and TypeScript.<br />
 I write simple, clean code, keep communication clear and deliver on time, so you can launch with confidence.<br />
