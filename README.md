@@ -34,11 +34,11 @@ I am open to freelance and remote work. Let's build something great together.
 
 <table>
   <tr>
-    <td align="center" width="110"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" width="60" height="60" alt="JavaScript" /><br />JavaScript</td>
-    <td align="center" width="110"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" width="60" height="60" alt="Python" /><br />Python</td>
-    <td align="center" width="110"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" width="60" height="60" alt="TypeScript" /><br />TypeScript</td>
-    <td align="center" width="110"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" width="60" height="60" alt="C++" /><br />C++</td>
-    <td align="center" width="110"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" width="60" height="60" alt="SQL" /><br />SQL</td>
+    <td align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" width="56" height="56" alt="JavaScript" /><br /><sub>JavaScript</sub></td>
+    <td align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" width="56" height="56" alt="Python" /><br /><sub>Python</sub></td>
+    <td align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" width="56" height="56" alt="TypeScript" /><br /><sub>TypeScript</sub></td>
+    <td align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" width="56" height="56" alt="C++" /><br /><sub>C++</sub></td>
+    <td align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" width="56" height="56" alt="SQL" /><br /><sub>SQL</sub></td>
   </tr>
 </table>
 
