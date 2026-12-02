@@ -15,9 +15,9 @@
 
 ## Currently Working On
 
-RAG and LLM-integrated applications
-GenAI
-Agentic AI
+- RAG and LLM-integrated applications
+- GenAI
+- Agentic AI
 
 ---
 
