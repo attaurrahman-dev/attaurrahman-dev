@@ -1,4 +1,4 @@
-## About Me
+## About Me :
 <h3 align="left">Hello, I'm Atta</h3>
 A full-stack developer who turns business ideas into fast, reliable web applications that are ready for real users.<br />
 I handle the whole product, from the database and secure APIs to a clean, easy-to-use interface, using MERN, Next.js and TypeScript.<br />
@@ -8,7 +8,7 @@ I am open to freelance and remote work. Let's build something great together.
 <br />
 <br />
 
-## Currently Working On
+## Currently Working On :
 
 - GenAI
 - Agentic AI
@@ -18,7 +18,7 @@ My Goal: Forward Deployed Engineer, working directly with clients to turn their 
 
 ---
 
-<h3 align="left">Let's Connect</h3>
+<h3 align="left">Contact: </h3>
 
 <table>
   <tr>
@@ -30,7 +30,7 @@ My Goal: Forward Deployed Engineer, working directly with clients to turn their 
 
 ---
 
-## Tech Stack
+## Tech Stack :
 
 <h3 align="left">Tech Stack</h3>
 
@@ -62,7 +62,7 @@ My Goal: Forward Deployed Engineer, working directly with clients to turn their 
 </table>
 
 --- 
-## Projects
+## Projects :
 
 | Project | Description | Live | Source |
 | --- | --- | --- | --- |
