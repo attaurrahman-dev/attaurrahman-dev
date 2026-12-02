@@ -8,13 +8,15 @@ I am open to freelance and remote work. Let's build something great together.
 <br />
 <br />
 
-## Socials
+<h3 align="left">Let's Connect</h3>
 
-<p>
-  <a href="https://www.linkedin.com/in/attaurrahman-dev"><img src="https://img.shields.io/badge/LinkedIn-0d1117?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iI2ZmOGMwMCIgZD0iTTIwLjQ0NyAyMC40NTJoLTMuNTU0di01LjU2OWMwLTEuMzI4LS4wMjctMy4wMzctMS44NTItMy4wMzctMS44NTMgMC0yLjEzNiAxLjQ0NS0yLjEzNiAyLjkzOXY1LjY2N0g5LjM1MVY5aDMuNDE0djEuNTYxaC4wNDZjLjQ3Ny0uOSAxLjYzNy0xLjg1IDMuMzctMS44NSAzLjYwMSAwIDQuMjY3IDIuMzcgNC4yNjcgNS40NTV2Ni4yODZ6TTUuMzM3IDcuNDMzYy0xLjE0NCAwLTIuMDYzLS45MjYtMi4wNjMtMi4wNjUgMC0xLjEzOC45Mi0yLjA2MyAyLjA2My0yLjA2MyAxLjE0IDAgMi4wNjQuOTI1IDIuMDY0IDIuMDYzIDAgMS4xMzktLjkyNSAyLjA2NS0yLjA2NCAyLjA2NXptMS43ODIgMTMuMDE5SDMuNTU1VjloMy41NjR2MTEuNDUyek0yMi4yMjUgMEgxLjc3MUMuNzkyIDAgMCAuNzc0IDAgMS43Mjl2MjAuNTQyQzAgMjMuMjI3Ljc5MiAyNCAxLjc3MSAyNGgyMC40NTFDMjMuMiAyNCAyNCAyMy4yMjcgMjQgMjIuMjcxVjEuNzI5QzI0IC43NzQgMjMuMiAwIDIyLjIyMiAwaC4wMDN6Ii8%2BPC9zdmc%2B" alt="LinkedIn" /></a>
-  <a href="https://x.com/AttaUrRahman__"><img src="https://img.shields.io/badge/X-0d1117?style=for-the-badge&logo=x&logoColor=ff8c00" alt="X" /></a>
-  <a href="mailto:aur2006.cs@gmail.com"><img src="https://img.shields.io/badge/Email-0d1117?style=for-the-badge&logo=gmail&logoColor=ff8c00" alt="Email" /></a>
-</p>
+<table>
+  <tr>
+    <td align="center"><a href="mailto:aur2006.cs@gmail.com"><img src="https://cdn.simpleicons.org/gmail/EA4335" width="56" height="56" alt="Email" /></a><br /><sub>Email</sub></td>
+    <td align="center"><a href="https://www.linkedin.com/in/attaurrahman-dev"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linkedin/linkedin-original.svg" width="56" height="56" alt="LinkedIn" /></a><br /><sub>LinkedIn</sub></td>
+    <td align="center"><a href="https://x.com/AttaUrRahman__"><picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/x/ffffff"><source media="(prefers-color-scheme: light)" srcset="https://cdn.simpleicons.org/x/000000"><img src="https://cdn.simpleicons.org/x/000000" width="56" height="56" alt="X" /></picture></a><br /><sub>X</sub></td>
+  </tr>
+</table>
 
 ---
 
