@@ -28,16 +28,26 @@ I am open to freelance and remote work. Let's build something great together.
 
 ## Tech Stack
 
+<h3 align="left">Tech Stack</h3>
+
 **Languages**
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=js,py,ts,cpp,mysql" alt="Languages" height="60" />
+  <img src="https://skillicons.dev/icons?i=js,py,ts,cpp" alt="Languages" height="60" />
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge" alt="SQL" height="60" />
 </p>
 
 **Frameworks and Libraries**
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=mongodb,mysql,express,react,nodejs,nextjs,tailwind,bootstrap" alt="Frameworks and Libraries" height="60" />
+  <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB" height="36" />
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" height="36" />
+  <img src="https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white" alt="Express" height="36" />
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" height="36" />
+  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" height="36" />
+  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js" height="36" />
+  <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" height="36" />
+  <img src="https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white" alt="Bootstrap" height="36" />
 </p>
 
 --- 
