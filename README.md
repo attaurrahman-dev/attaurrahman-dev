@@ -8,6 +8,14 @@ I am open to freelance and remote work. Let's build something great together.
 <br />
 <br />
 
+## Currently Working On
+
+- RAG and LLM-integrated applications
+- GenAI
+- Agentic AI
+
+---
+
 <h3 align="left">Let's Connect</h3>
 
 <table>
@@ -17,14 +25,6 @@ I am open to freelance and remote work. Let's build something great together.
     <td align="center"><a href="https://x.com/AttaUrRahman__"><picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/x/ffffff"><source media="(prefers-color-scheme: light)" srcset="https://cdn.simpleicons.org/x/000000"><img src="https://cdn.simpleicons.org/x/000000" width="56" height="56" alt="X" /></picture></a><br /><sub>X</sub></td>
   </tr>
 </table>
-
----
-
-## Currently Working On
-
-- RAG and LLM-integrated applications
-- GenAI
-- Agentic AI
 
 ---
 
