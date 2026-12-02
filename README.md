@@ -32,8 +32,6 @@ My Goal: Forward Deployed Engineer, working directly with clients to turn their 
 
 ## Tech Stack :
 
-<h3 align="left">Tech Stack</h3>
-
 **Languages**
 
 <table>
