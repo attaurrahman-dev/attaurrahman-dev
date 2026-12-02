@@ -46,16 +46,14 @@ I am open to freelance and remote work. Let's build something great together.
 
 <table>
   <tr>
-    <td align="center" width="110"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" width="60" height="60" alt="MongoDB" /><br />MongoDB</td>
-    <td align="center" width="110"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" width="60" height="60" alt="MySQL" /><br />MySQL</td>
-    <td align="center" width="110"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original.svg" width="60" height="60" alt="Express" /><br />Express</td>
-    <td align="center" width="110"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" width="60" height="60" alt="React" /><br />React</td>
-  </tr>
-  <tr>
-    <td align="center" width="110"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" width="60" height="60" alt="Node.js" /><br />Node.js</td>
-    <td align="center" width="110"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nextjs/nextjs-original.svg" width="60" height="60" alt="Next.js" /><br />Next.js</td>
-    <td align="center" width="110"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/tailwindcss/tailwindcss-original.svg" width="60" height="60" alt="Tailwind CSS" /><br />Tailwind CSS</td>
-    <td align="center" width="110"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-original.svg" width="60" height="60" alt="Bootstrap" /><br />Bootstrap</td>
+    <td align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" width="56" height="56" alt="MongoDB" /><br /><sub>MongoDB</sub></td>
+    <td align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" width="56" height="56" alt="MySQL" /><br /><sub>MySQL</sub></td>
+    <td align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/express/ffffff"><source media="(prefers-color-scheme: light)" srcset="https://cdn.simpleicons.org/express/000000"><img src="https://cdn.simpleicons.org/express/000000" width="56" height="56" alt="Express" /></picture><br /><sub>Express</sub></td>
+    <td align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" width="56" height="56" alt="React" /><br /><sub>React</sub></td>
+    <td align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" width="56" height="56" alt="Node.js" /><br /><sub>Node.js</sub></td>
+    <td align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/nextdotjs/ffffff"><source media="(prefers-color-scheme: light)" srcset="https://cdn.simpleicons.org/nextdotjs/000000"><img src="https://cdn.simpleicons.org/nextdotjs/000000" width="56" height="56" alt="Next.js" /></picture><br /><sub>Next.js</sub></td>
+    <td align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/tailwindcss/tailwindcss-original.svg" width="56" height="56" alt="Tailwind CSS" /><br /><sub>Tailwind CSS</sub></td>
+    <td align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-original.svg" width="56" height="56" alt="Bootstrap" /><br /><sub>Bootstrap</sub></td>
   </tr>
 </table>
 
