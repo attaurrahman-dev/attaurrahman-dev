@@ -1,4 +1,6 @@
-<h1 align="center">Hi, I'm Atta Ur Rahman</h1> <h3 align="center">AI Software Engineer | I help businesses cut manual work with AI chatbots & agents.</h3>
+## About Me
+<h3 align="left">Hello I'm Atta</h3>
+A full-stack developer who turns business ideas into reliable, production-ready web applications. I take full ownership of a product, from database design and secure APIs to a fast, polished user interface, using MERN, Next.js and TypeScript. I deliver clean, scalable code, communicate clearly and ship on time, so teams and clients can launch with confidence. I am open to freelance and remote opportunities.
 
 <br />
 <br />
@@ -25,28 +27,31 @@
 
 **Languages**
 
-![JavaScript](https://img.shields.io/badge/JavaScript-0d1117?style=flat-square&logo=javascript&logoColor=ff8c00)
-![C++](https://img.shields.io/badge/C++-0d1117?style=flat-square&logo=cplusplus&logoColor=ff8c00)
-![Python](https://img.shields.io/badge/Python-0d1117?style=flat-square&logo=python&logoColor=ff8c00)
-![TypeScript](https://img.shields.io/badge/TypeScript-0d1117?style=flat-square&logo=typescript&logoColor=ff8c00)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=flat&logo=cplusplus&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=mysql&logoColor=white)
 
 **Frameworks and Libraries**
 
-![MongoDB](https://img.shields.io/badge/MongoDB-0d1117?style=flat-square&logo=mongodb&logoColor=ff8c00)
-![Express](https://img.shields.io/badge/Express-0d1117?style=flat-square&logo=express&logoColor=ff8c00)
-![React](https://img.shields.io/badge/React-0d1117?style=flat-square&logo=react&logoColor=ff8c00)
-![Node.js](https://img.shields.io/badge/Node.js-0d1117?style=flat-square&logo=nodedotjs&logoColor=ff8c00)
-![Next.js](https://img.shields.io/badge/Next.js-0d1117?style=flat-square&logo=nextdotjs&logoColor=ff8c00)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-0d1117?style=flat-square&logo=tailwindcss&logoColor=ff8c00)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-0d1117?style=flat-square&logo=bootstrap&logoColor=ff8c00)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
+![Express](https://img.shields.io/badge/Express-000000?style=flat&logo=express&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat&logo=nextdotjs&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat&logo=tailwindcss&logoColor=white)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=flat&logo=bootstrap&logoColor=white)
 
 --- 
 ## Projects
 
 | Project | Description | Live | Source |
 | --- | --- | --- | --- |
+| **Forever** | Full-stack e-commerce app | Live | Code |
 | **WanderLust** | Full-stack travel listing app | Live | Code |
 | **NoteTaker** | Full-stack note-taking app | Live | Code |
-| **Forever** | Full-stack e-commerce app | Live | Code |
+
 
 ---
