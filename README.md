@@ -69,8 +69,8 @@ My Goal: Forward Deployed Engineer, working directly with clients to turn their 
 
 | Project | Description | Live | Source |
 | --- | --- | --- | --- |
-| **Forever** | Full-stack e-commerce app | Live | Code |
-| **WanderLust** | Full-stack travel listing app | Live | Code |
-| **NoteTaker** | Full-stack note-taking app | Live | Code |
+| **Forever** | E-Commerce app | [Live](https://your-forever-live-url.com) | [Code](https://github.com/your-username/forever) |
+| **WanderLust** | Travel listing app | [Live](https://your-wanderlust-live-url.com) | [Code](https://github.com/your-username/wanderlust) |
+| **NoteTaker** | Note-taking app | [Live](https://your-notetaker-live-url.com) | [Code](https://github.com/your-username/notetaker) |
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=3178C6&height=3" width="100%" alt="" />
