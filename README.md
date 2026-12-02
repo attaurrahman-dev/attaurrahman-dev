@@ -1,4 +1,4 @@
-<h1 align="center">Hi, I'm Atta Ur Rahman</h1> <h3 align="center">AI Software Engineer | I help businesses cut manual work with AI chatbots & agents.</h3>
+<h1 align="center">Hi, I am Atta Ur Rahman</h1> <h3 align="center">AI Software Engineer | I help businesses cut manual work with AI chatbots & agents.</h3>
 
 I am a full-stack developer who designs and ships complete web applications, from the database and API to a clean, responsive interface. I work with the MERN stack, TypeScript and Next.js, and I focus on reliable code, clear structure and steady delivery. A strong base in C++ and data structures helps me write efficient solutions. I am open to freelance and remote work.
 
