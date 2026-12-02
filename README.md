@@ -1,13 +1,11 @@
 <h1 align="center">Hi, I'm Atta Ur Rahman</h1>
 <h3 align="center">MERN Full-Stack Developer | RAG and LLM Apps</h3>
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=FF8C00&center=true&vCenter=true&width=600&lines=Full-Stack+Developer;Building+RAG+%26+LLM+Apps;Open+to+Freelance+and+Remote+Work" alt="Typing SVG" />
-</p>
-
 ---
 
 ## About Me
+
+**AI Software Engineer | I help businesses cut manual work with AI chatbots & agents.**
 
 I am a MERN full-stack developer who builds and ships complete web applications. I am now building apps that use RAG and LLMs. I have a strong base in C++ and data structures and algorithms. I am open to freelance and remote work.
 
@@ -26,6 +24,8 @@ I am a MERN full-stack developer who builds and ships complete web applications.
 ## Currently Working On
 
 - RAG and LLM-integrated applications
+- GenAI
+- Agentic AI
 - System Design (scalability, architecture patterns, trade-offs)
 - Forward Deployed Engineering
 
@@ -62,3 +62,13 @@ I am a MERN full-stack developer who builds and ships complete web applications.
 | **Forever** | Full-stack e-commerce app | [Live](https://forever-frontend-three-puce.vercel.app/) | [Code](https://github.com/attaurrahman-dev/FullStack-e-commerce-App.git) |
 
 ---
+
+
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=attaurrahman-dev&bg_color=0d1117&color=ff8c00&line=ff8c00&point=ffffff&area=true&area_color=ff8c00&hide_border=true" alt="Activity Graph" />
+</p>
+
+---
+
+<p align="center">
+  Open to opportunities. Reach me on <a href="https://www.linkedin.com/in/attaurrahman-dev">LinkedIn</a> or at <a href="mailto:aur2006.cs@gmail.com">aur2006.cs@gmail.com</a>.
+</p>
