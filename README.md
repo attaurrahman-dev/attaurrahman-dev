@@ -27,8 +27,7 @@ My Goal: Forward Deployed Engineer, working directly with clients to turn their 
   </tr>
 </table>
 
----
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=3178C6&height=3" width="100%" alt="" />
 
 
 ## Tech Stack :
@@ -60,7 +59,8 @@ My Goal: Forward Deployed Engineer, working directly with clients to turn their 
   </tr>
 </table>
 
---- 
+<img src="https://capsule-render.vercel.app/api?type=rect&color=3178C6&height=3" width="100%" alt="" />
+
 ## Projects :
 
 | Project | Description | Live | Source |
@@ -69,5 +69,4 @@ My Goal: Forward Deployed Engineer, working directly with clients to turn their 
 | **WanderLust** | Full-stack travel listing app | Live | Code |
 | **NoteTaker** | Full-stack note-taking app | Live | Code |
 
-
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=3178C6&height=3" width="100%" alt="" />
