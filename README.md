@@ -1,6 +1,9 @@
 ## About Me
-<h3 align="left">Hello I'm Atta</h3>
-A full-stack developer who turns business ideas into reliable, production-ready web applications. I take full ownership of a product, from database design and secure APIs to a fast, polished user interface, using MERN, Next.js and TypeScript. I deliver clean, scalable code, communicate clearly and ship on time, so teams and clients can launch with confidence. I am open to freelance and remote opportunities.
+<h3 align="left">Hello, I'm Atta</h3>
+I'm a full-stack developer who turns business ideas into fast, reliable, production-ready web applications.<br />
+I own the product end to end, from database design and secure APIs to a polished, responsive interface, using MERN, Next.js and TypeScript.<br />
+I write clean, scalable code, communicate clearly and deliver on schedule, so teams and clients can launch with confidence.<br />
+Open to freelance and remote opportunities. Let's build something great together.
 
 <br />
 <br />
