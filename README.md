@@ -10,9 +10,10 @@ I am open to freelance and remote work. Let's build something great together.
 
 ## Currently Working On
 
-- RAG and LLM-integrated applications
 - GenAI
 - Agentic AI
+- System Design
+**My Goal:** Forward Deployed Engineer, working directly with clients to turn their business problems into reliable solutions.
 
 ---
 
