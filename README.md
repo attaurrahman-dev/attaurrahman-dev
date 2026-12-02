@@ -1,20 +1,18 @@
 <h1 align="center">Hi, I'm Atta Ur Rahman</h1>
-<h3 align="center">MERN Full-Stack Developer | RAG and LLM Apps</h3>
+<h3 align="center">AI Software Engineer | I help businesses cut manual work with AI chatbots & agents.</h3>
 
 ---
 
 ## About Me
 
-**AI Software Engineer | I help businesses cut manual work with AI chatbots & agents.**
-
-I am a MERN full-stack developer who builds and ships complete web applications. I am now building apps that use RAG and LLMs. I have a strong base in C++ and data structures and algorithms. I am open to freelance and remote work.
+I build AI chatbots and agents that remove repetitive manual work for businesses. I design and ship complete products end to end, from the database and API to a clean user interface, using the MERN stack, TypeScript and Next.js. My work with RAG and LLMs turns company data into tools that give clear, reliable answers. A strong base in C++ and data structures keeps my code efficient. I am open to freelance and remote work.
 
 ---
 
 ## Socials
 
 <p>
-  <a href="https://www.linkedin.com/in/attaurrahman-dev"><img src="https://img.shields.io/badge/LinkedIn-0d1117?style=for-the-badge&logo=linkedin&logoColor=ff8c00" alt="LinkedIn" /></a>
+  <a href="https://www.linkedin.com/in/attaurrahman-dev"><img src="https://img.shields.io/badge/LinkedIn-0d1117?style=for-the-badge" alt="LinkedIn" /></a>
   <a href="https://x.com/AttaUrRahman__"><img src="https://img.shields.io/badge/X-0d1117?style=for-the-badge&logo=x&logoColor=ff8c00" alt="X" /></a>
   <a href="mailto:aur2006.cs@gmail.com"><img src="https://img.shields.io/badge/Email-0d1117?style=for-the-badge&logo=gmail&logoColor=ff8c00" alt="Email" /></a>
 </p>
@@ -60,12 +58,6 @@ I am a MERN full-stack developer who builds and ships complete web applications.
 | **WanderLust** | Full-stack travel listing app | [Live](https://wanderlust-k5g7.onrender.com/listings) | [Code](https://github.com/attaurrahman-dev/wanderLust.git) |
 | **NoteTaker** | Full-stack note-taking app | [Live](https://note-taker-unhv.onrender.com) | [Code](https://github.com/attaurrahman-dev/note-taker.git) |
 | **Forever** | Full-stack e-commerce app | [Live](https://forever-frontend-three-puce.vercel.app/) | [Code](https://github.com/attaurrahman-dev/FullStack-e-commerce-App.git) |
-
----
-
-
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=attaurrahman-dev&bg_color=0d1117&color=ff8c00&line=ff8c00&point=ffffff&area=true&area_color=ff8c00&hide_border=true" alt="Activity Graph" />
-</p>
 
 ---
 
