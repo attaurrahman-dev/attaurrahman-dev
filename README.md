@@ -62,24 +62,3 @@ I am a MERN full-stack developer who builds and ships complete web applications.
 | **Forever** | Full-stack e-commerce app | [Live](https://forever-frontend-three-puce.vercel.app/) | [Code](https://github.com/attaurrahman-dev/FullStack-e-commerce-App.git) |
 
 ---
-
-## GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=attaurrahman-dev&show_icons=true&hide_border=true&bg_color=0d1117&title_color=ff8c00&icon_color=ff8c00&text_color=c9d1d9" alt="GitHub Stats" height="170" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=attaurrahman-dev&layout=compact&hide_border=true&bg_color=0d1117&title_color=ff8c00&text_color=c9d1d9" alt="Top Languages" height="170" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com/?user=attaurrahman-dev&background=0d1117&ring=ff8c00&fire=ff8c00&currStreakLabel=ff8c00&currStreakNum=c9d1d9&sideNums=c9d1d9&sideLabels=c9d1d9&dates=8b949e&hide_border=true" alt="Streak" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=attaurrahman-dev&bg_color=0d1117&color=ff8c00&line=ff8c00&point=ffffff&area=true&area_color=ff8c00&hide_border=true" alt="Activity Graph" />
-</p>
-
----
-
-<p align="center">
-  Open to opportunities. Reach me on <a href="https://www.linkedin.com/in/attaurrahman-dev">LinkedIn</a> or at <a href="mailto:aur2006.cs@gmail.com">aur2006.cs@gmail.com</a>.
-</p>
