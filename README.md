@@ -5,7 +5,6 @@
 ## About Me
 
 **I build web products that launch on time and work for real users.**
-
 From the database and secure APIs to a clean, easy-to-use interface, I take your idea all the way to a live product, with simple code and clear communication at every step.
 
 **Open to freelance and remote work.** Have an idea or a role in mind? Let's talk.
