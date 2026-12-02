@@ -1,11 +1,6 @@
-<h1 align="center">Hi, I'm Atta Ur Rahman</h1>
-<h3 align="center">AI Software Engineer | I help businesses cut manual work with AI chatbots & agents.</h3>
+<h1 align="center">Hi, I'm Atta Ur Rahman</h1> <h3 align="center">AI Software Engineer | I help businesses cut manual work with AI chatbots & agents.</h3>
 
----
-
-## About Me
-
-I build AI chatbots and agents that remove repetitive manual work for businesses. I design and ship complete products end to end, from the database and API to a clean user interface, using the MERN stack, TypeScript and Next.js. My work with RAG and LLMs turns company data into tools that give clear, reliable answers. A strong base in C++ and data structures keeps my code efficient. I am open to freelance and remote work.
+I am a full-stack developer who designs and ships complete web applications, from the database and API to a clean, responsive interface. I work with the MERN stack, TypeScript and Next.js, and I focus on reliable code, clear structure and steady delivery. A strong base in C++ and data structures helps me write efficient solutions. I am open to freelance and remote work.
 
 ---
 
@@ -60,7 +55,3 @@ I build AI chatbots and agents that remove repetitive manual work for businesses
 | **Forever** | Full-stack e-commerce app | [Live](https://forever-frontend-three-puce.vercel.app/) | [Code](https://github.com/attaurrahman-dev/FullStack-e-commerce-App.git) |
 
 ---
-
-<p align="center">
-  Open to opportunities. Reach me on <a href="https://www.linkedin.com/in/attaurrahman-dev">LinkedIn</a> or at <a href="mailto:aur2006.cs@gmail.com">aur2006.cs@gmail.com</a>.
-</p>
