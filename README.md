@@ -29,7 +29,12 @@ My Goal: Forward Deployed Engineer, working directly with clients to turn their 
 
 <td align="center"><a href="https://www.linkedin.com/in/attaurrahman-dev"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linkedin/linkedin-original.svg" width="56" height="56" alt="LinkedIn" /></a><br /><sub>LinkedIn</sub></td>
 
-<td align="center"><a href="https://mail.google.com/mail/?view=cm&fs=1&to=aur2006.cs@gmail.com"><img src="https://cdn.simpleicons.org/gmail/EA4335" width="56" height="56" alt="Email" /></a><br /><sub>Email</sub></td>
+<td align="center">
+  <a href="https://mail.google.com/mail/?view=cm&fs=1&to=aur2006.cs@gmail.com">
+    <img src="https://img.icons8.com/ios/100/ffffff/gmail-new.png" width="56" height="56" alt="Email" />
+  </a><br />
+  <sub>Email</sub>
+</td>
 
 <td align="center"><a href="https://x.com/AttaUrRahman__"><picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/x/ffffff"><source media="(prefers-color-scheme: light)" srcset="https://cdn.simpleicons.org/x/000000"><img src="https://cdn.simpleicons.org/x/000000" width="56" height="56" alt="X" /></picture></a><br /><sub>X</sub></td>
 
