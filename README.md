@@ -25,27 +25,9 @@ My Goal: Forward Deployed Engineer, working directly with clients to turn their 
 
 <table>
   <tr>
-    <td align="center">
-      <a href="https://www.linkedin.com/in/attaurrahman-dev">
-        <img src="https://cdn.simpleicons.org/linkedin/0A66C2" width="56" height="56" alt="LinkedIn" />
-      </a>
-      <br />
-      <sub>LinkedIn</sub>
-    </td>
-    <td align="center">
-      <a href="mailto:aur2006.cs@gmail.com">
-        <img src="https://cdn.simpleicons.org/gmail/EA4335" width="56" height="56" alt="Email" />
-      </a>
-      <br />
-      <sub>Email</sub>
-    </td>
-    <td align="center">
-      <a href="https://x.com/AttaUrRahman__">
-        <img src="https://cdn.simpleicons.org/x/000000" width="56" height="56" alt="X" />
-      </a>
-      <br />
-      <sub>X (Twitter)</sub>
-    </td>
+       <td align="center"><a href="https://www.linkedin.com/in/attaurrahman-dev"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linkedin/linkedin-original.svg" width="56" height="56" alt="LinkedIn" /></a><br /><sub>LinkedIn</sub></td>
+       <td align="center"><a href="mailto:aur2006.cs@gmail.com"><img src="https://cdn.simpleicons.org/gmail/EA4335" width="56" height="56" alt="Email" /></a><br /><sub>Email</sub></td>
+       <td align="center"><a href="https://x.com/AttaUrRahman__"><picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/x/ffffff"><source media="(prefers-color-scheme: light)" srcset="https://cdn.simpleicons.org/x/000000"><img src="https://cdn.simpleicons.org/x/000000" width="54" height="52" alt="X" /></picture></a><br /><sub>X</sub></td>
   </tr>
 </table>
 
