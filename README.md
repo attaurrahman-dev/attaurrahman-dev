@@ -44,7 +44,7 @@ My Goal: Forward Deployed Engineer, working directly with clients to turn their 
         <img src="https://cdn.simpleicons.org/x/000000" width="56" height="56" alt="X" />
       </a>
       <br />
-      <sub>X</sub>
+      <sub>X (Twitter)</sub>
     </td>
   </tr>
 </table>
