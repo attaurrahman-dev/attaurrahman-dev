@@ -74,3 +74,4 @@ My Goal: Forward Deployed Engineer, working directly with clients to turn their 
 | **NoteTaker** | Note-taking app | [Live](https://your-notetaker-live-url.com) | [Code](https://github.com/your-username/notetaker) |
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=3178C6&height=3" width="100%" alt="" />
+
