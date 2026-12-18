@@ -1,13 +1,13 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=3178C6&height=170&section=header&text=Hello%2C%20I%27m%20Atta&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Full-Stack%20Developer%20%7C%20MERN%2C%20Next.js%2C%20TypeScript&descSize=16&descAlignY=60" width="100%" alt="Hello, I'm Atta" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=3178C6&height=170&section=header&text=Hello%2C%20I%27m%20Atta&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=AI%20Software%20Engineer&descSize=20&descAlignY=60" width="100%" alt="Hello, I'm Atta" />
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=3178C6&height=3" width="100%" alt="" />
 
 ## About Me
 
-**I build web products that launch on time and work for real users.** <br/>
-From the database and secure APIs to a clean, easy-to-use interface, I take your idea all the way to a live product, with simple code and clear communication at every step.
+I help businesses save time by turning repetitive manual work into reliable, automated systems, using AI agents and RAG where they fit.<br/>
+I take care of the whole product, from the database and secure APIs to a clean interface, with clear updates from the first idea to the live launch.
 
-**Open to freelance and remote work.** Have an idea or a role in mind? Let's talk.
+Have a process to automate or a role to fill? Let's talk.
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=3178C6&height=3" width="100%" alt="" />
 
