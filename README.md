@@ -65,6 +65,7 @@ My Goal: Forward Deployed Engineer, working directly with clients to turn their 
     <td align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" width="56" height="56" alt="Node.js" /><br /><sub>Node.js</sub></td>
     <td align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/nextdotjs/ffffff"><source media="(prefers-color-scheme: light)" srcset="https://cdn.simpleicons.org/nextdotjs/000000"><img src="https://cdn.simpleicons.org/nextdotjs/000000" width="56" height="56" alt="Next.js" /></picture><br /><sub>Next.js</sub></td>
     <td align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" width="56" height="56" alt="Docker" /><br /><sub>Docker</sub></td>
+    <td align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original.svg" width="56" height="56" alt="Redis" /><br /><sub>Redis</sub></td>
   </tr>
 </table>
 
